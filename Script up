@@ -1,0 +1,6 @@
+-- Place this inside StarterGui > ScreenGui > LocalScript
+
+local player = game.Players.LocalPlayer
+
+-- Kick yourself with a custom message
+player:Kick("Follow Zynx Repost and Execute again")
